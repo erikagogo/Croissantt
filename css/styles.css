@@ -13,7 +13,9 @@ img {
   display: block;
   margin: 0 auto;
 }
-
+.bg-warning {
+  background-color: gold;
+}
 .email-link {
   text-align: center;
 }
